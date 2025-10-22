@@ -3,6 +3,6 @@ import { protect } from "../middleware/auth.js";
 import { getStreamToken } from "../controllers/chat.js";
 const router = express.Router();
 
-router.get("/token", protect, getStreamToken);
+router.get("/stream-token", protect, getStreamToken);
 
 export default router;
